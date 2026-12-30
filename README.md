@@ -10,7 +10,7 @@ Open circuit boards for a solar-assisted VTOL drone: a Raspberry Pi CM5 computer
 flowchart LR
   S[42 solar cells, about 24 V] --> B2[Board 2: solar charger]
   B2 <--> P[Battery packs, 12S, about 50 V]
-  P --> M[Fuses and disconnect] --> E[Speed controllers and 3 motors]
+  P --> M[Fuses and disconnect] --> E[Speed controllers and 5 motors]
   P --> B1[Board 1: CM5 computer]
   P --> R[Separate regulator] --> B3[Board 3: flight controller]
   B1 <-->|routes and flight data| B3
@@ -18,7 +18,7 @@ flowchart LR
   B1 --- W[4G and Wi-Fi to home server]
   B3 --- G[GPS, compass, airspeed, 900 MHz backup radio]
   B3 -->|control signals| E
-  B3 --> T[Tilt and tail servos]
+  B3 --> T[Wing, tail and rudder servos]
 ```
 
 The boards are separate on purpose. The flight controller has its own processor and its own power, so a crash on the computer board should not stop the aircraft balancing or flying its stored route.
@@ -27,11 +27,11 @@ The boards are separate on purpose. The flight controller has its own processor 
 
 | Board | Main parts | Target size | Status |
 |---|---|---|---|
-| **1. Computer** | Raspberry Pi CM5, 4G modem slot (Quectel EM06-A planned), SSD and AI module slots, camera network port and 12 V supply | 120 x 100 mm | Spec |
+| **1. Computer** | Raspberry Pi CM5, 4G modem slot (Quectel EM06-A planned), SSD and AI module slots, camera network port and 12 V supply | 128 x 119 mm | Draft design done, not built |
 | **2. Solar charger** | Step-up solar charger (24 V panels to a 50 V battery), fuses, battery monitor | 90 x 60 mm | Spec |
 | **3. Flight controller** | STM32H743 processor, two motion sensors, barometer, motor and servo outputs, running [ArduPilot](https://ardupilot.org/) | 60 x 45 mm | Spec |
 
-Motor power stays off these boards. Three motors at up to 70 A each need bought fuses, a main disconnect and heavy wire.
+Motor power stays off these boards. The four lift motors and one pusher need bought fuses, a main disconnect and heavy wire, sized once the motors are chosen.
 
 ## Plan
 
