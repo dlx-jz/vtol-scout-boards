@@ -1,3 +1,4 @@
+successfully downloaded text file (SHA: 6452450653c0ce8193c97fbd3ea10316a473596a)
 # VTOL Scout Boards
 
 Open circuit boards for a solar-assisted VTOL drone: a Raspberry Pi CM5 computer board, a solar battery charger and an ArduPilot flight controller. They are being designed for the [VTOL Scout](https://github.com/dlx-jz/vtol-scout) airframe, a 3D-printed aircraft of about 15 kg that takes off vertically and cruises on a wing.
@@ -52,6 +53,10 @@ First flights are planned on a proven, bought ArduPilot controller, not on board
 ## Help wanted
 
 Spotted a mistake, or built something similar? Open an issue. Advice on 12S solar charging, CM5 carrier boards and custom ArduPilot hardware is especially welcome. A star helps others find it.
+
+## Support
+
+MIT licensed and free to use — no paywalls or sponsor-only parts. If this project helps you, [sponsor dlx-jz](https://github.com/sponsors/dlx-jz) to help cover filament, test hardware and maintenance time (when the Sponsor button is active). A star or a build report helps too.
 
 ## Licence
 
