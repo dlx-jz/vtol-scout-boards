@@ -53,10 +53,6 @@ First flights are planned on a proven, bought ArduPilot controller, not on board
 
 Spotted a mistake, or built something similar? Open an issue. Advice on 12S solar charging, CM5 carrier boards and custom ArduPilot hardware is especially welcome. A star helps others find it.
 
-## Support
-
-MIT licensed and free to use — no paywalls or sponsor-only parts. If this project helps you, [sponsor dlx-jz](https://github.com/sponsors/dlx-jz) to help cover filament, test hardware and maintenance time (when the Sponsor button is active). A star or a build report helps too.
-
 ## Licence
 
 [MIT](LICENSE)
