@@ -1,4 +1,3 @@
-successfully downloaded text file (SHA: 6452450653c0ce8193c97fbd3ea10316a473596a)
 # VTOL Scout Boards
 
 Open circuit boards for a solar-assisted VTOL drone: a Raspberry Pi CM5 computer board, a solar battery charger and an ArduPilot flight controller. They are being designed for the [VTOL Scout](https://github.com/dlx-jz/vtol-scout) airframe, a 3D-printed aircraft of about 15 kg that takes off vertically and cruises on a wing.
