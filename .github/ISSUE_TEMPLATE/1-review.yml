@@ -1,0 +1,15 @@
+name: Design review
+description: Check a circuit, part or safety choice and tell us what you found
+labels: ["help wanted"]
+body:
+  - type: dropdown
+    id: board
+    attributes: {label: "Which board?", options: ["Board 1: CM5 computer", "Board 2: solar charger", "Board 3: flight controller", "Wiring between the boards"]}
+    validations: {required: true}
+  - type: textarea
+    id: found
+    attributes: {label: "What did you find?", description: "Say what you checked, and link the datasheet or calculation."}
+    validations: {required: true}
+  - type: input
+    id: background
+    attributes: {label: "How do you know?", placeholder: "For example: built a 12S charger, read the datasheet"}

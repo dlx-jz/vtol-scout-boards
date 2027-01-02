@@ -1,0 +1,13 @@
+name: Idea or problem
+description: Suggest a change, or report something wrong
+body:
+  - type: textarea
+    id: what
+    attributes: {label: "What would you change, and why?", description: "Add a source link if you have one."}
+    validations: {required: true}
+  - type: checkboxes
+    id: pr
+    attributes:
+      label: Pull request
+      options:
+        - label: I would like to work on this myself

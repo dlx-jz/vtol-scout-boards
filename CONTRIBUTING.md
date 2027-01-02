@@ -22,3 +22,5 @@ Corrections, part suggestions and test reports are welcome. You don't need to bu
 1. Open an issue first for bigger changes so the approach is clear.
 2. Make a small, focused pull request.
 3. Describe what changed and how you checked it.
+
+Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
